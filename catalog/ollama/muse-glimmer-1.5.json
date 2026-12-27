@@ -1,0 +1,13 @@
+{
+  "engine": "ollama",
+  "id": "muse-glimmer-1.5",
+  "releaseDate": "2026-12-18",
+  "variants": [
+    {
+      "id": "muse-glimmer-1.5:30b-q4_K",
+      "name": "muse-glimmer-1.5:30b-q4_K",
+      "vram": 24,
+      "ram": 32
+    }
+  ]
+}
