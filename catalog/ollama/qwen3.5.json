@@ -1,0 +1,19 @@
+{
+  "engine": "ollama",
+  "id": "qwen3.5",
+  "releaseDate": "2026-03-02",
+  "variants": [
+    {
+      "id": "qwen3.5:4b",
+      "name": "qwen3.5:4b",
+      "vram": 6,
+      "ram": 16
+    },
+    {
+      "id": "qwen3.5:9b",
+      "name": "qwen3.5:9b",
+      "vram": 10,
+      "ram": 16
+    }
+  ]
+}
