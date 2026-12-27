@@ -1,0 +1,13 @@
+{
+  "engine": "ollama",
+  "id": "qwen4",
+  "releaseDate": "2026-12-04",
+  "variants": [
+    {
+      "id": "qwen4:35b-a3b-q4_K_M",
+      "name": "qwen4:35b-a3b-q4_K_M",
+      "vram": 24,
+      "ram": 64
+    }
+  ]
+}
