@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "version": "9cad81a82b0f",
+  "models": [
+    {
+      "engine": "basalt",
+      "id": "muse-glimmer-1.5",
+      "releaseDate": "2026-12-18",
+      "variants": [
+        {
+          "id": "glimmer",
+          "name": "Glimmer 1.5 · STQ 3bit",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "Muse-Glimmer-1.5-30B-STQ-3.00bpw-Attn3.50.basalt",
+              "sha256": "5331df43e820378e271b54d5f964c0a4f6859ce45cc21c9a21c9a3fdf40182ed"
+            }
+          ]
+        }
+      ],
+      "repository": "florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt"
+    },
+    {
+      "engine": "basalt",
+      "id": "qwen4",
+      "releaseDate": "2026-12-04",
+      "variants": [
+        {
+          "id": "qwen4",
+          "name": "Qwen4 · NVFP4",
+          "vram": 16,
+          "ram": 64,
+          "files": [
+            {
+              "path": "Qwen4-35B-A3B-NVFP4.basalt",
+              "sha256": "09bc931b1a7b8e2544fcc2b9d8c567f72e778fd4b4cbad0d7c21f7a74e3d07c0"
+            }
+          ]
+        }
+      ],
+      "repository": "jesdga/Qwen4-35B-A3B-Basalt"
+    },
+    {
+      "engine": "lightning",
+      "id": "muse-glimmer-1.5",
+      "releaseDate": "2026-12-18",
+      "variants": [
+        {
+          "id": "t2-3",
+          "name": "Muse-Glimmer 1.5 30B · T2 · 3L",
+          "vram": 10,
+          "ram": 16,
+          "files": [
+            {
+              "path": "t2/model.fitq",
+              "sha256": "3a917cf9abdfccec53b96f52547eec442b9a391c0b2dd412c7aaf6aacaacaf57"
+            },
+            {
+              "path": "drafters/t2-only-3l-kor/drafter.fitq",
+              "sha256": "fa2f43fe6951bc0205d2177c9222319ee17ede72f87569fab541ad081b3b43f3"
+            }
+          ]
+        },
+        {
+          "id": "t2-3-v",
+          "name": "Muse-Glimmer 1.5 30B · T2 · 3L · 비전",
+          "vram": 10,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t2/model.fitq",
+              "sha256": "3a917cf9abdfccec53b96f52547eec442b9a391c0b2dd412c7aaf6aacaacaf57"
+            },
+            {
+              "path": "drafters/t2-only-3l-kor/drafter.fitq",
+              "sha256": "fa2f43fe6951bc0205d2177c9222319ee17ede72f87569fab541ad081b3b43f3"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t2-5",
+          "name": "Muse-Glimmer 1.5 30B · T2 · 5L",
+          "vram": 12,
+          "ram": 16,
+          "files": [
+            {
+              "path": "t2/model.fitq",
+              "sha256": "3a917cf9abdfccec53b96f52547eec442b9a391c0b2dd412c7aaf6aacaacaf57"
+            },
+            {
+              "path": "drafters/t2-only-5l-kor/drafter.fitq",
+              "sha256": "15d23d672b62c7506e389b2e74c8941d02ab41fca5f123227bd14d860eb674ad"
+            }
+          ]
+        },
+        {
+          "id": "t2-5-v",
+          "name": "Muse-Glimmer 1.5 30B · T2 · 5L · 비전",
+          "vram": 12,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t2/model.fitq",
+              "sha256": "3a917cf9abdfccec53b96f52547eec442b9a391c0b2dd412c7aaf6aacaacaf57"
+            },
+            {
+              "path": "drafters/t2-only-5l-kor/drafter.fitq",
+              "sha256": "15d23d672b62c7506e389b2e74c8941d02ab41fca5f123227bd14d860eb674ad"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t2-0",
+          "name": "Muse-Glimmer 1.5 30B · T2 · 가속 끔",
+          "vram": 8,
+          "ram": 16,
+          "files": [
+            {
+              "path": "t2/model.fitq",
+              "sha256": "3a917cf9abdfccec53b96f52547eec442b9a391c0b2dd412c7aaf6aacaacaf57"
+            }
+          ]
+        },
+        {
+          "id": "t2-0-v",
+          "name": "Muse-Glimmer 1.5 30B · T2 · 가속 끔 · 비전",
+          "vram": 8,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t2/model.fitq",
+              "sha256": "3a917cf9abdfccec53b96f52547eec442b9a391c0b2dd412c7aaf6aacaacaf57"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t3-3",
+          "name": "Muse-Glimmer 1.5 30B · T3 · 3L",
+          "vram": 12,
+          "ram": 16,
+          "files": [
+            {
+              "path": "t3/model.fitq",
+              "sha256": "7b3ead0ca8fae78ccf3fa56dbbbc44098e894cb39c00e36149ef58f954fa79b7"
+            },
+            {
+              "path": "drafters/3l-kor/drafter.fitq",
+              "sha256": "07ad06bf10b371003cf826e1aeda74bca8c0aea4000e769e3cd62de30210a8c4"
+            }
+          ]
+        },
+        {
+          "id": "t3-3-v",
+          "name": "Muse-Glimmer 1.5 30B · T3 · 3L · 비전",
+          "vram": 12,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t3/model.fitq",
+              "sha256": "7b3ead0ca8fae78ccf3fa56dbbbc44098e894cb39c00e36149ef58f954fa79b7"
+            },
+            {
+              "path": "drafters/3l-kor/drafter.fitq",
+              "sha256": "07ad06bf10b371003cf826e1aeda74bca8c0aea4000e769e3cd62de30210a8c4"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t3-5",
+          "name": "Muse-Glimmer 1.5 30B · T3 · 5L",
+          "vram": 16,
+          "ram": 16,
+          "files": [
+            {
+              "path": "t3/model.fitq",
+              "sha256": "7b3ead0ca8fae78ccf3fa56dbbbc44098e894cb39c00e36149ef58f954fa79b7"
+            },
+            {
+              "path": "drafters/5l-kor/drafter.fitq",
+              "sha256": "70903d8ed41eb1ef74af5ead68b76cad255ab9804967928dd00aa8dba2a8b5db"
+            }
+          ]
+        },
+        {
+          "id": "t3-5-v",
+          "name": "Muse-Glimmer 1.5 30B · T3 · 5L · 비전",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t3/model.fitq",
+              "sha256": "7b3ead0ca8fae78ccf3fa56dbbbc44098e894cb39c00e36149ef58f954fa79b7"
+            },
+            {
+              "path": "drafters/5l-kor/drafter.fitq",
+              "sha256": "70903d8ed41eb1ef74af5ead68b76cad255ab9804967928dd00aa8dba2a8b5db"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t3-0",
+          "name": "Muse-Glimmer 1.5 30B · T3 · 가속 끔",
+          "vram": 12,
+          "ram": 16,
+          "files": [
+            {
+              "path": "t3/model.fitq",
+              "sha256": "7b3ead0ca8fae78ccf3fa56dbbbc44098e894cb39c00e36149ef58f954fa79b7"
+            }
+          ]
+        },
+        {
+          "id": "t3-0-v",
+          "name": "Muse-Glimmer 1.5 30B · T3 · 가속 끔 · 비전",
+          "vram": 12,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t3/model.fitq",
+              "sha256": "7b3ead0ca8fae78ccf3fa56dbbbc44098e894cb39c00e36149ef58f954fa79b7"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t4-3",
+          "name": "Muse-Glimmer 1.5 30B · T4 · 3L",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t4/model.fitq",
+              "sha256": "a43e6bf6671e806478eaa33311c162d08d8eba372a3563a84171e84ae9fec474"
+            },
+            {
+              "path": "drafters/3l-kor/drafter.fitq",
+              "sha256": "07ad06bf10b371003cf826e1aeda74bca8c0aea4000e769e3cd62de30210a8c4"
+            }
+          ]
+        },
+        {
+          "id": "t4-3-v",
+          "name": "Muse-Glimmer 1.5 30B · T4 · 3L · 비전",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t4/model.fitq",
+              "sha256": "a43e6bf6671e806478eaa33311c162d08d8eba372a3563a84171e84ae9fec474"
+            },
+            {
+              "path": "drafters/3l-kor/drafter.fitq",
+              "sha256": "07ad06bf10b371003cf826e1aeda74bca8c0aea4000e769e3cd62de30210a8c4"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t4-5",
+          "name": "Muse-Glimmer 1.5 30B · T4 · 5L",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t4/model.fitq",
+              "sha256": "a43e6bf6671e806478eaa33311c162d08d8eba372a3563a84171e84ae9fec474"
+            },
+            {
+              "path": "drafters/5l-kor/drafter.fitq",
+              "sha256": "70903d8ed41eb1ef74af5ead68b76cad255ab9804967928dd00aa8dba2a8b5db"
+            }
+          ]
+        },
+        {
+          "id": "t4-5-v",
+          "name": "Muse-Glimmer 1.5 30B · T4 · 5L · 비전",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t4/model.fitq",
+              "sha256": "a43e6bf6671e806478eaa33311c162d08d8eba372a3563a84171e84ae9fec474"
+            },
+            {
+              "path": "drafters/5l-kor/drafter.fitq",
+              "sha256": "70903d8ed41eb1ef74af5ead68b76cad255ab9804967928dd00aa8dba2a8b5db"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        },
+        {
+          "id": "t4-0",
+          "name": "Muse-Glimmer 1.5 30B · T4 · 가속 끔",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t4/model.fitq",
+              "sha256": "a43e6bf6671e806478eaa33311c162d08d8eba372a3563a84171e84ae9fec474"
+            }
+          ]
+        },
+        {
+          "id": "t4-0-v",
+          "name": "Muse-Glimmer 1.5 30B · T4 · 가속 끔 · 비전",
+          "vram": 16,
+          "ram": 32,
+          "files": [
+            {
+              "path": "t4/model.fitq",
+              "sha256": "a43e6bf6671e806478eaa33311c162d08d8eba372a3563a84171e84ae9fec474"
+            },
+            {
+              "path": "vision_t4/vision_t4.fitq",
+              "sha256": "b213073bc68ed2b63f5af841370e5e5af15b92d2e88e43de82c56ce6b09fb2b9"
+            }
+          ]
+        }
+      ],
+      "repository": "pora1245/Muse-Glimmer-1.5-30B-FITQ-Lightning"
+    },
+    {
+      "engine": "ollama",
+      "id": "muse-glimmer-1.5",
+      "releaseDate": "2026-12-18",
+      "variants": [
+        {
+          "id": "muse-glimmer-1.5:30b-q4_K",
+          "name": "muse-glimmer-1.5:30b-q4_K",
+          "vram": 24,
+          "ram": 32
+        }
+      ]
+    },
+    {
+      "engine": "ollama",
+      "id": "qwen3.5",
+      "releaseDate": "2026-03-02",
+      "variants": [
+        {
+          "id": "qwen3.5:4b",
+          "name": "qwen3.5:4b",
+          "vram": 6,
+          "ram": 16
+        },
+        {
+          "id": "qwen3.5:9b",
+          "name": "qwen3.5:9b",
+          "vram": 10,
+          "ram": 16
+        }
+      ]
+    },
+    {
+      "engine": "ollama",
+      "id": "qwen4",
+      "releaseDate": "2026-12-04",
+      "variants": [
+        {
+          "id": "qwen4:35b-a3b-q4_K_M",
+          "name": "qwen4:35b-a3b-q4_K_M",
+          "vram": 24,
+          "ram": 64
+        }
+      ]
+    }
+  ]
+}
